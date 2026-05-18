@@ -1,15 +1,184 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+app/build/
+.release/
+
+# Gradle files
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# Gradle wrapper jar (keep the wrapper, but ignore the jar if it's downloaded)
+gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration file (sdk path, etc)
 local.properties
+
+# Log files
+*.log
+
+# Android Studio generated files and folders
+.idea/
+.idea/caches/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/gradle.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+.DS_Store
+*.iml
+*.iws
+*.ipr
+/.idea/
+/android
+
+# Captured package files from instrumentation testing
+captures/
+
+# IntelliJ
+out/
+
+# User-specific configurations
+.idea/caches/
+.idea/libraries/
+.idea/shelf/
+.idea/.name
+.idea/compiler.xml
+.idea/copyright/profiles_settings.xml
+.idea/encodings.xml
+.idea/misc.xml
+.idea/scopes/scope_settings.xml
+.idea/vcs.xml
+.idea/jsLibraryMappings.xml
+.idea/datasources.xml
+.idea/dataSources.ids
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services
+google-services.json
+app/google-services.json
+
+# Firebase
+*.firebase.json
+
+# Crashlytics
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# NavGraph Editor
+.nav/
+
+# Kotlin
+.kotlin/
+app/.kotlin/
+
+# Kotlin compiled classes
+*.kotlin_build
+
+# Native
+*.o
+*.so
+*.dylib
+
+# Android Profiling
+*.hprof
+
+# Test reports
+test-output/
+test-result/
+
+# Gradle cache
+.gradle/
+gradle/
+
+# Build artifacts
+**/build/
+**/intermediates/
+**/outputs/
+**/tmp/
+**/generated/
+**/snapshot/
+
+# Version control
+*.orig
+
+# Intellij Patch Plugin
+*.patch
+
+# External native build folder
+cmake-build-debug/
+cmake-build-release/
+
+# .vscode
+.vscode/
+
+# Firebase
+firebase-debug.log
+
+# Proguard
+proguard/
+proguard-project.txt
+proguard.cfg
+
+# Backup files
+*.bak
+*.backup
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# npm
+npm-debug.log
+yarn-error.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Secret keys
+*.pem
+*.key
+*.crt
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
